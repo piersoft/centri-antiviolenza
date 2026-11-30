@@ -278,6 +278,15 @@
   ],
   "riscontro": "VIA ERNESTO FAGIANI 17"
  },
+ "Calabria|Cosenza|Cosenza|Via S. Martino, 23": {
+  "istat": "078045",
+  "precisione": "civico",
+  "pt": [
+   39.292997,
+   16.254398
+  ],
+  "riscontro": "VIA SAN MARTINO 23"
+ },
  "Calabria|Cosenza|Paterno Calabro|Via San Pietro snc": {
   "istat": "078094",
   "precisione": "via",
@@ -3365,6 +3374,15 @@
   ],
   "riscontro": "VIA GIUSEPPE UNGARETTI"
  },
+ "Toscana|Lucca|Ponte di Campia – Gallicano|Via Provinciale, 6 (Centro antiviolenza a Ponte di Campia) Villaggio Unrra, 46 (Sportello a Castelnuovo Garfagnana)": {
+  "istat": "046015",
+  "precisione": "civico",
+  "pt": [
+   44.057986,
+   10.431328
+  ],
+  "riscontro": "VIA PROVINCIALE 6"
+ },
  "Toscana|Lucca|Ponte di Campia – Gallicano|Via Provinciale, 6 Ponte di Campia": {
   "istat": "046015",
   "precisione": "civico",
@@ -3419,6 +3437,15 @@
   ],
   "riscontro": "VIA ANGELO GALLI TASSI 8"
  },
+ "Toscana|Pisa|San Miniato|Via dei Beccai, 54": {
+  "istat": "050032",
+  "precisione": "civico",
+  "pt": [
+   43.6949,
+   10.84831
+  ],
+  "riscontro": "VIA DEI BECCAI 54"
+ },
  "Toscana|Pisa|San Miniato|Via dei Beccaia, 54": {
   "istat": "050032",
   "precisione": "civico",
@@ -3427,6 +3454,15 @@
    10.84831
   ],
   "riscontro": "VIA DEI BECCAI 54"
+ },
+ "Toscana|Pistoia|Montecatini|Via Bellini, 32B": {
+  "istat": "047011",
+  "precisione": "civico",
+  "pt": [
+   43.891823,
+   10.763517
+  ],
+  "riscontro": "VIA VINCENZO BELLINI 32"
  },
  "Toscana|Pistoia|Pistoia|Piazza Belvedere, 5": {
   "istat": "047014",
@@ -3472,6 +3508,15 @@
    11.131424
   ],
   "riscontro": "VIA 25 APRILE 122"
+ },
+ "Toscana|Siena|Piancastagnaio|Via Antonio Gramsci, 158/G": {
+  "istat": "052020",
+  "precisione": "civico",
+  "pt": [
+   42.849376,
+   11.690511
+  ],
+  "riscontro": "VIALE ANTONIO GRAMSCI 158A"
  },
  "Toscana|Siena|Piancastagnaio|Viale Gramsci, 158/G": {
   "istat": "052020",
@@ -3536,6 +3581,15 @@
   ],
   "riscontro": "VIA DOGANA 1"
  },
+ "Trentino-Alto Adige/Südtirol|Trento|Trento, Sportelli a: Rovereto, Cles, Cavalese, Riva del Garda|Sede Trento: Via della Dogana, 1 Sede Rovereto: Via Flaim, 20 Sede Cles: Via Giovanni e Tina Lorenzoni, 27 Sede Cavalese: Via Guglielmo Marconi, 10 Sede Riva del Garda: Via Rainer Maria Rilke 8": {
+  "istat": "022205",
+  "precisione": "comune",
+  "pt": [
+   46.06395,
+   11.10766
+  ],
+  "riscontro": null
+ },
  "Umbria|Perugia|Città della Pieve|Palazzo Baglioni, via G. Garibaldi 9": {
   "istat": "054012",
   "precisione": "comune",
@@ -3564,6 +3618,15 @@
   "riscontro": null
  },
  "Umbria|Perugia|Gubbio|Parcheggio Ex Seminario": {
+  "istat": "054024",
+  "precisione": "comune",
+  "pt": [
+   43.34792,
+   12.54175
+  ],
+  "riscontro": null
+ },
+ "Umbria|Perugia|Gubbio|Parcheggio Ex Seminario - Viale Teatro Romano": {
   "istat": "054024",
   "precisione": "comune",
   "pt": [
