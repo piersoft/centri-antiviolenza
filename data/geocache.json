@@ -197,6 +197,15 @@
   ],
   "riscontro": "VIA TRIESTE 48"
  },
+ "Basilicata|Matera|Matera|Via Aldo Moro, 1": {
+  "istat": "077014",
+  "precisione": "via",
+  "pt": [
+   40.664778,
+   16.59962
+  ],
+  "riscontro": "VIALE ALDO MORO (civico più vicino: 17)"
+ },
  "Basilicata|Matera|Matera|Via Aldo Moro,1": {
   "istat": "077014",
   "precisione": "via",
@@ -214,6 +223,15 @@
    15.802686
   ],
   "riscontro": "VIA CALABRIA 1"
+ },
+ "Basilicata|Potenza|Potenza|Via dei Ligustri, 32": {
+  "istat": "076063",
+  "precisione": "civico",
+  "pt": [
+   40.631613,
+   15.800555
+  ],
+  "riscontro": "VIA DEI LIGUSTRI 32"
  },
  "Basilicata|Potenza|Potenza|Via dei Ligustri,32": {
   "istat": "076063",
@@ -637,6 +655,15 @@
    13.942055
   ],
   "riscontro": "VIA MORGIONI 76"
+ },
+ "Campania|Napoli|Marano|Piazzetta della Pace, 5": {
+  "istat": "063041",
+  "precisione": "comune",
+  "pt": [
+   40.88943,
+   14.16219
+  ],
+  "riscontro": null
  },
  "Campania|Napoli|Mugnano di Napoli - Ambito N16|VIA F. Crispi 10": {
   "istat": "063048",
@@ -1214,6 +1241,15 @@
   ],
   "riscontro": "VIA ARMANDO DIAZ 5D"
  },
+ "Friuli-Venezia Giulia|Gorizia|Gorizia, Gradisca d'Isonzo, Aquileia, Gonars, Trevignano Udinese|Via Diaz 5, c/o Palazzo Alvarez": {
+  "istat": "031007",
+  "precisione": "civico",
+  "pt": [
+   45.943235,
+   13.618898
+  ],
+  "riscontro": "VIA ARMANDO DIAZ 5D"
+ },
  "Friuli-Venezia Giulia|Gorizia|Grado|Via Michelangelo Buonarroti, 10": {
   "istat": "031009",
   "precisione": "civico",
@@ -1232,6 +1268,15 @@
   ],
   "riscontro": "VIA LUIGI GALVANI 18"
  },
+ "Friuli-Venezia Giulia|Pordenone|Pordenone|Via B. Cairoli, 1 (Pordenone) Via Renato Del Din, 9 (Tolmezzo) Presso il Distretto Ospedaliero Via Ettoreo, 4 - 2° piano, stanza 22 (Sacile) Viale della Vittoria, 11 (Maniago) Via Mazzini, 17 presso Villa Businello - piano terra (Spilimbergo) Via Mazzini, 5 (San Daniele) Piazza Municipio, 1 (Gemona) Via Frangipane, 3 presso Villa Pontoni (Tarcento) Piazza Dante - ex scuole elementari (Codroipo)": {
+  "istat": "093033",
+  "precisione": "civico",
+  "pt": [
+   45.96134,
+   12.6562
+  ],
+  "riscontro": "VIA BENEDETTO CAIROLI 1"
+ },
  "Friuli-Venezia Giulia|Pordenone|Pordenone|Viale Dante, 19": {
   "istat": "093033",
   "precisione": "civico",
@@ -1249,6 +1294,15 @@
    13.7687871
   ],
   "riscontro": "OpenStreetMap: Via San Silvestro, 3-5, Trieste"
+ },
+ "Friuli-Venezia Giulia|Trieste|Trieste|Via San Silvestro, 5": {
+  "istat": "032006",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   45.6480365,
+   13.7686878
+  ],
+  "riscontro": "OpenStreetMap: Via San Silvestro, 5, Trieste"
  },
  "Friuli-Venezia Giulia|Udine|Tolmezzo|Via R.Del Din,9A": {
   "istat": "030121",
@@ -1322,6 +1376,15 @@
   ],
   "riscontro": "CORSO DELLA REPUBBLICA 130"
  },
+ "Lazio|Frosinone|Frosinone|Piazza Domenico Marzi, 1 Piano S1": {
+  "istat": "060038",
+  "precisione": "civico",
+  "pt": [
+   41.641279,
+   13.350895
+  ],
+  "riscontro": "PIAZZA DOMENICO MARZI 1"
+ },
  "Lazio|Frosinone|Frosinone|Piazza Domenico Marzi, 1 – Piano S1": {
   "istat": "060038",
   "precisione": "civico",
@@ -1340,6 +1403,15 @@
   ],
   "riscontro": "PIAZZA SEI DICEMBRE 2"
  },
+ "Lazio|Frosinone|Isola dei Liri|Piazza SS Triade, 8": {
+  "istat": "060043",
+  "precisione": "civico",
+  "pt": [
+   41.678872,
+   13.571903
+  ],
+  "riscontro": "PIAZZA SANTISSIMA TRIADE 8"
+ },
  "Lazio|Frosinone|Sora|Lungoliri Cavour, 12": {
   "istat": "060074",
   "precisione": "civico",
@@ -1357,6 +1429,15 @@
    13.606048
   ],
   "riscontro": "VIA GABRIELE D'ANNUNZIO 17"
+ },
+ "Lazio|Frosinone|Sora|Via Lungoliri Camillo Benso di Cavour, 12": {
+  "istat": "060074",
+  "precisione": "comune",
+  "pt": [
+   41.73293,
+   13.57872
+  ],
+  "riscontro": null
  },
  "Lazio|Latina|Aprilia, Cisterna di Latina, Cori, Rocca Massima|Via Pontina Km 46,600": {
   "istat": "059001",
@@ -1402,6 +1483,15 @@
    12.8605402
   ],
   "riscontro": "OpenStreetMap: Piazza Vittorio Emanuele II 17 B, Rieti"
+ },
+ "Lazio|Rieti|Rieti|Piazza Vittorio Emanuele II, 17/D": {
+  "istat": "057059",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   42.4026266,
+   12.8605402
+  ],
+  "riscontro": "OpenStreetMap: Piazza Vittorio Emanuele II, 17/D, Rieti"
  },
  "Lazio|Roma|Anguillara|Via del Fosso Pietroso 9": {
   "istat": "058005",
@@ -1655,6 +1745,15 @@
   ],
   "riscontro": "VIA CASSIA 5"
  },
+ "Lazio|Roma|Roma|Piazzale Antonio Tosti, 4": {
+  "istat": "058091",
+  "precisione": "civico",
+  "pt": [
+   41.857041,
+   12.501411
+  ],
+  "riscontro": "PIAZZALE ANTONIO TOSTI 4"
+ },
  "Lazio|Roma|Roma|Viale di Villa Pamphili, 71": {
   "istat": "058091",
   "precisione": "civico",
@@ -1718,6 +1817,15 @@
   ],
   "riscontro": "OpenStreetMap: Piazza Fenice, 5/1B, Chiavari"
  },
+ "Liguria|Genova|Genova, Genova Sanpierdarena, Genova Pontedecimo|Piazza Colombo, 3/7 (Genova); c/o il Centro Civico Burane lo via Nicolò D’Aste, 8 (Genova Sanpierdarena); c/o Casa Circondariale (Genova Pontedecimo)": {
+  "istat": "010025",
+  "precisione": "civico",
+  "pt": [
+   44.406417,
+   8.943258
+  ],
+  "riscontro": "PIAZZA COLOMBO 3"
+ },
  "Liguria|Genova|Genova|Piazza Colombo, 3/7": {
   "istat": "010025",
   "precisione": "civico",
@@ -1780,6 +1888,24 @@
    9.817774
   ],
   "riscontro": "VIA RICCARDO MIGLIARI 21"
+ },
+ "Liguria|La Spezia|La Spezia|Via Riccardo Migliari, 21": {
+  "istat": "011015",
+  "precisione": "civico",
+  "pt": [
+   44.11025,
+   9.817774
+  ],
+  "riscontro": "VIA RICCARDO MIGLIARI 21"
+ },
+ "Liguria|La Spezia|Sarzana|Piazza Dino Ricchetti, 3": {
+  "istat": "011027",
+  "precisione": "via",
+  "pt": [
+   44.114946,
+   9.964528
+  ],
+  "riscontro": "PIAZZA DINO RICCHETTI (civico più vicino: 8)"
  },
  "Liguria|La Spezia|Sarzana|Piazza Ricchetti, 3": {
   "istat": "011027",
@@ -2348,6 +2474,15 @@
   ],
   "riscontro": "VIA CARLO ROBBIONI 14"
  },
+ "Marche|Ancona|Ancona|Via Senigallia, 16": {
+  "istat": "042002",
+  "precisione": "civico",
+  "pt": [
+   43.602963,
+   13.504706
+  ],
+  "riscontro": "VIA SENIGALLIA 16"
+ },
  "Marche|Ancona|Ancona|Via Sinigallia, 16": {
   "istat": "042002",
   "precisione": "civico",
@@ -2375,6 +2510,15 @@
   ],
   "riscontro": "PIAZZALE AZZOLINO 18"
  },
+ "Marche|Macerata|Macerata, Civitanova Marche, Castel Raimondo, Porto Recanati, Tolentino e Sarnano|Piazza Mazzini, 36": {
+  "istat": "043023",
+  "precisione": "civico",
+  "pt": [
+   43.298947,
+   13.454441
+  ],
+  "riscontro": "PIAZZA GIUSEPPE MAZZINI 36"
+ },
  "Marche|Macerata|Macerata, Civitanova Marche, Castel Raimondo, Porto Recanati, Tolentino e Sarnano|Piazza Mazzini,36": {
   "istat": "043023",
   "precisione": "civico",
@@ -2392,6 +2536,15 @@
    12.913705
   ],
   "riscontro": "VIA ARMANDO DIAZ 10"
+ },
+ "Molise|Campobasso|Campobasso|Via Conte Rosso, 21A": {
+  "istat": "070006",
+  "precisione": "civico",
+  "pt": [
+   41.549641,
+   14.659604
+  ],
+  "riscontro": "VIA CONTE ROSSO 21"
  },
  "Molise|Campobasso|Campobasso|Via Conterosso, 21A": {
   "istat": "070006",
@@ -2627,6 +2780,15 @@
   ],
   "riscontro": "OpenStreetMap: Via Napoli, 308, Bari"
  },
+ "Puglia|Bari|Bitonto, Palo del Colle, Mariotto|Piazza Aldo Moro 25/a": {
+  "istat": "072011",
+  "precisione": "civico",
+  "pt": [
+   41.108946,
+   16.691426
+  ],
+  "riscontro": "PIAZZA ALDO MORO 25"
+ },
  "Puglia|Bari|Bitonto, Palo del Colle, Mariotto|Via Monsignor Calamita, 18": {
   "istat": "072011",
   "precisione": "indirizzo_osm",
@@ -2681,6 +2843,15 @@
   ],
   "riscontro": null
  },
+ "Puglia|Bari|Palo del Colle|Via Abate Fornari, 27": {
+  "istat": "072033",
+  "precisione": "civico",
+  "pt": [
+   41.05734,
+   16.70703
+  ],
+  "riscontro": "VIA ABATE FORNARI 27"
+ },
  "Puglia|Bari|Polignano a Mare|Via Don Luigi Sturzo nc": {
   "istat": "072035",
   "precisione": "via",
@@ -2708,6 +2879,15 @@
   ],
   "riscontro": "VIALE DON LUIGI STURZO 46"
  },
+ "Puglia|Barletta-Andria-Trani|Barletta|Piazza Aldo Moro, 16": {
+  "istat": "110002",
+  "precisione": "civico",
+  "pt": [
+   41.319202,
+   16.278679
+  ],
+  "riscontro": "PIAZZA ALDO MORO 16"
+ },
  "Puglia|Barletta-Andria-Trani|Barletta|Piazza Aldo Moro, 16; Via F. D’Aragona, 143": {
   "istat": "110002",
   "precisione": "civico",
@@ -2717,6 +2897,15 @@
   ],
   "riscontro": "PIAZZA ALDO MORO 16"
  },
+ "Puglia|Barletta-Andria-Trani|Barletta|Via F. D’Aragona, 143": {
+  "istat": "110002",
+  "precisione": "civico",
+  "pt": [
+   41.318,
+   16.286911
+  ],
+  "riscontro": "VIA FERDINANDO I D'ARAGONA 143"
+ },
  "Puglia|Barletta-Andria-Trani|Trani|Via G. di Vittorio, 60": {
   "istat": "110009",
   "precisione": "comune",
@@ -2725,6 +2914,24 @@
    16.39726
   ],
   "riscontro": null
+ },
+ "Puglia|Brindisi|Brindisi|Via Cappuccini, 124": {
+  "istat": "074001",
+  "precisione": "civico",
+  "pt": [
+   40.635263,
+   17.928007
+  ],
+  "riscontro": "VIA CAPPUCCINI 124"
+ },
+ "Puglia|Brindisi|Brindisi|Via Cocceio Nerva, 30": {
+  "istat": "074001",
+  "precisione": "civico",
+  "pt": [
+   40.633766,
+   17.935943
+  ],
+  "riscontro": "VIA COCCEIO NERVA 30"
  },
  "Puglia|Brindisi|Brindisi|Via Giulio Cesare 22/t angolo via cocceio nerva": {
   "istat": "074001",
@@ -2744,6 +2951,15 @@
   ],
   "riscontro": "VIA TOR PISANA 98"
  },
+ "Puglia|Brindisi|Latiano|Piazza Bartolo Longo, 17": {
+  "istat": "074009",
+  "precisione": "civico",
+  "pt": [
+   40.551281,
+   17.71698
+  ],
+  "riscontro": "PIAZZA BARTOLO LONGO 17"
+ },
  "Puglia|Brindisi|Mesagne|Piazza Bartolo Longo, 17": {
   "istat": "074010",
   "precisione": "via",
@@ -2752,6 +2968,15 @@
    17.794406
   ],
   "riscontro": "VIA BEATO BARTOLO LONGO (civico più vicino: 0)"
+ },
+ "Puglia|Brindisi|Torre Santa Susanna|Via San Rocco, 50; Sportello presso il Consultorio familiare ASL di Torre Santa Susanna; Sportelli anche a Erchie e San Pancrazio Salentino": {
+  "istat": "074019",
+  "precisione": "civico",
+  "pt": [
+   40.467118,
+   17.741471
+  ],
+  "riscontro": "VIA SAN ROCCO 50"
  },
  "Puglia|Foggia|Cerignola|Via Recanati, 52": {
   "istat": "071020",
@@ -2780,6 +3005,15 @@
   ],
   "riscontro": "VIA GIACOMO MATTEOTTI 128"
  },
+ "Puglia|Foggia|Manfredonia|Via Barletta presso Casa di Comunità": {
+  "istat": "071029",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   41.6395239,
+   15.9231323
+  ],
+  "riscontro": "OpenStreetMap: Via Barletta, Manfredonia"
+ },
  "Puglia|Foggia|Manfredonia|Via San Lorenzo, 47": {
   "istat": "071029",
   "precisione": "indirizzo_osm",
@@ -2797,6 +3031,15 @@
    15.376488
   ],
   "riscontro": "VIA PALMIRO TOGLIATTI 36"
+ },
+ "Puglia|Foggia|San Severo|Via Soccorso 176/a": {
+  "istat": "071051",
+  "precisione": "civico",
+  "pt": [
+   41.683325,
+   15.38513
+  ],
+  "riscontro": "VIA SOCCORSO 176"
  },
  "Puglia|Lecce|Casarano|Via Padre Stomeo, snc": {
   "istat": "075016",
@@ -2825,6 +3068,15 @@
   ],
   "riscontro": "VIA SANTA MARIA DEL PARADISO 12"
  },
+ "Puglia|Lecce|Parabita|Via Padre Stomeo, snc": {
+  "istat": "075059",
+  "precisione": "comune",
+  "pt": [
+   40.05835,
+   18.11255
+  ],
+  "riscontro": null
+ },
  "Puglia|Taranto|Martina Franca|Viale Della Libertà 29": {
   "istat": "073013",
   "precisione": "civico",
@@ -2842,6 +3094,15 @@
    17.264183
   ],
   "riscontro": "VIA CAGLIARI"
+ },
+ "Sardegna|Cagliari|Cagliari, Sportello a Quartu Sant'Elena|Via Cimarosa, 7 (Centro antiviolenza a Cagliari) Via Irlanda n. 56, 09045 (Sportello a Quartu Sant’Elena)": {
+  "istat": "118006",
+  "precisione": "civico",
+  "pt": [
+   39.21804,
+   9.12557
+  ],
+  "riscontro": "VIA DOMENICO CIMAROSA 7"
  },
  "Sardegna|Cagliari|Cagliari|Via Cimarosa, 7": {
   "istat": "118006",
@@ -2905,6 +3166,15 @@
    9.66672
   ],
   "riscontro": null
+ },
+ "Sardegna|Ogliastra|Elini|Via Pompei, 27": {
+  "istat": "116005",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   39.9000249,
+   9.5311637
+  ],
+  "riscontro": "OpenStreetMap: Via Pompei, 27, Elini"
  },
  "Sardegna|Oristano|Oristano|Via Tirso, 8": {
   "istat": "115045",
@@ -2996,6 +3266,15 @@
   ],
   "riscontro": "VIA CAPPELLO 27"
  },
+ "Sicilia|Caltanissetta|Caltanissetta|Via Trieste, 132": {
+  "istat": "085004",
+  "precisione": "civico",
+  "pt": [
+   37.49439,
+   14.05296
+  ],
+  "riscontro": "VIALE TRIESTE 132"
+ },
  "Sicilia|Catania|Acireale|Via Galatea, 224": {
   "istat": "087004",
   "precisione": "civico",
@@ -3031,6 +3310,15 @@
    14.51462
   ],
   "riscontro": "VIA GRAZIA 41"
+ },
+ "Sicilia|Catania|Catania|Via Donizzetti, 51": {
+  "istat": "087015",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   37.6091283,
+   15.1614555
+  ],
+  "riscontro": "OpenStreetMap: Via Donizzetti, 51, Catania"
  },
  "Sicilia|Catania|Catania|Via G. Macherione, 14": {
   "istat": "087015",
@@ -3248,6 +3536,15 @@
   ],
   "riscontro": "VIALE PAPA PAOLO SESTO 67"
  },
+ "Sicilia|Siracusa|Lentini|Via Catania 96 (Lentini); L.go A. Moro Ang. via Calamandrei snc (Carlentini); Piazza Palestro 26 (Catania); Salita Marineo, 12 (Vizzini); c/o Delegazione Comunale (Mascalucia); Presso servizi sociali (Francofonte); Via Archia 40 (Siracusa).": {
+  "istat": "089011",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   37.2872205,
+   15.0013428
+  ],
+  "riscontro": "OpenStreetMap: Via Catania 96, Lentini"
+ },
  "Sicilia|Siracusa|Lentini|Via Catania 96/98": {
   "istat": "089011",
   "precisione": "indirizzo_osm",
@@ -3320,6 +3617,15 @@
   ],
   "riscontro": "VIA DEL MEZZETTA 1"
  },
+ "Toscana|Firenze|Firenze|Via del Mezzetta, 1/interno": {
+  "istat": "048017",
+  "precisione": "civico",
+  "pt": [
+   43.771804,
+   11.298025
+  ],
+  "riscontro": "VIA DEL MEZZETTA 1"
+ },
  "Toscana|Grosseto|Grosseto, Follonica, Cabalbio, Arcidosso e Manciano|Via Ansedonia, 6 – Grosseto": {
   "istat": "053011",
   "precisione": "civico",
@@ -3329,7 +3635,25 @@
   ],
   "riscontro": "VIA ANSEDONIA 6"
  },
+ "Toscana|Grosseto|Grosseto|Via Roma, 75": {
+  "istat": "053011",
+  "precisione": "via",
+  "pt": [
+   42.766666,
+   11.110032
+  ],
+  "riscontro": "VIA ROMA (civico più vicino: 74)"
+ },
  "Toscana|Grosseto|Orbetello|Via Carlo Steeb, 1": {
+  "istat": "053018",
+  "precisione": "civico",
+  "pt": [
+   42.436612,
+   11.209362
+  ],
+  "riscontro": "VIA DON CARLO STEEB 1"
+ },
+ "Toscana|Grosseto|Orbetello|Via Don Carlo Steeb, 1": {
   "istat": "053018",
   "precisione": "civico",
   "pt": [
@@ -3401,6 +3725,15 @@
   ],
   "riscontro": "VIA MARCO POLO 6"
  },
+ "Toscana|Massa-Carrara|Arpiola di Mulazzo, Villafranca-Bagnone, Filattiera, Pontremoli, Tresana, Fivizzano, Licciana Nardi|c/o Casa Presidio Distrettuale (Sede di Arpiola di Mulazzo) c/o Palazzo Baracchini Ufficio Servizio Sociale (Sede di Villafranca/Bagnone) Via Giuseppe Mazzini c/o piano terra Palazzo Galli Bonaventuri, Piazzetta Aurelio Saffi (Sede di Pontremoli) Piazza Vittorio Emanuele II, 34/C c/o sede \"Dal libro alla Solidarietà\" (Sede di Fivizzano) Sedi anche a Albiano Magra; Filattiera; Tresana; Licciana Nardi": {
+  "istat": "045012",
+  "precisione": "comune",
+  "pt": [
+   44.2963,
+   9.88412
+  ],
+  "riscontro": null
+ },
  "Toscana|Massa-Carrara|Arpiola, Mulazzo, Villafranca-Bagnone, Filattiera, Pontremoli, Tresana, Fivizzano, Licciana Nardi|Mulazzo c/o Casa della Salute": {
   "istat": "045012",
   "precisione": "comune",
@@ -3427,6 +3760,24 @@
    10.138019
   ],
   "riscontro": "VIA PIETRO PELLEGRINI 1"
+ },
+ "Toscana|Massa-Carrara|Massa|Via Pietro Pellegrini, 1": {
+  "istat": "045010",
+  "precisione": "civico",
+  "pt": [
+   44.023187,
+   10.138019
+  ],
+  "riscontro": "VIA PIETRO PELLEGRINI 1"
+ },
+ "Toscana|Massa-Carrara|Montignoso|Via Carlo Sforza, 58": {
+  "istat": "045011",
+  "precisione": "via",
+  "pt": [
+   44.014348,
+   10.16018
+  ],
+  "riscontro": "VIA CARLO SFORZA (civico più vicino: 57)"
  },
  "Toscana|Pisa|Pisa|Via Galli Tassi, 8": {
   "istat": "050026",
@@ -3716,6 +4067,15 @@
   ],
   "riscontro": "VIA PIAVE-PAIANE (civico più vicino: 4)"
  },
+ "Veneto|Belluno|Ponte nelle Alpi, Sportelli a Belluno, Feltre, Sedico|Via del Piave, 5": {
+  "istat": "025040",
+  "precisione": "via",
+  "pt": [
+   46.178955,
+   12.307154
+  ],
+  "riscontro": "VIA PIAVE-PAIANE (civico più vicino: 4)"
+ },
  "Veneto|Padova|Cittadella; Sportello di Camposampiero; Sportello di Vigodarzere|(Cittadella) Stradella del Cristo, 31; (Camposampiero) Via Tiso, 12; (Vigodarzere) via Ca' Pisani, 74A": {
   "istat": "028032",
   "precisione": "civico",
@@ -3787,6 +4147,15 @@
    12.033458
   ],
   "riscontro": "VIA MONTE GRAPPA"
+ },
+ "Veneto|Treviso|Quinto di Treviso, Sportello a Mogliano Veneto|Viale Francia, 2": {
+  "istat": "026064",
+  "precisione": "comune",
+  "pt": [
+   45.642,
+   12.15616
+  ],
+  "riscontro": null
  },
  "Veneto|Treviso|Quinto di Treviso|Viale Francia, 2": {
   "istat": "026064",
@@ -3860,6 +4229,15 @@
   ],
   "riscontro": "VIA CA' BOLDU' 120"
  },
+ "Veneto|Venezia|San Donà di Piave, Sportelli a Jesolo e Caorle|Via Ca Boldù 120": {
+  "istat": "027033",
+  "precisione": "civico",
+  "pt": [
+   45.639158,
+   12.572613
+  ],
+  "riscontro": "VIA CA' BOLDU' 120"
+ },
  "Veneto|Venezia|Venezia, Mira|(Mestre) Via Bissagola, 14": {
   "istat": "027042",
   "precisione": "civico",
@@ -3868,6 +4246,15 @@
    12.253947
   ],
   "riscontro": "VIA BISSAGOLA 14"
+ },
+ "Veneto|Venezia|Venezia, Sportelli a Cannaregio, al Lido, Sportelli dell'Università Ca' Foscari e IUAV|(Venezia Cannaregio) Villa Groggia Calle del Capitello 3160/A; (Lido di Venezia) Via Sandro Gallo 32/A": {
+  "istat": "027042",
+  "precisione": "civico",
+  "pt": [
+   45.413466,
+   12.367443
+  ],
+  "riscontro": "VIA SANDRO GALLO 32"
  },
  "Veneto|Verona|Legnago|": {
   "istat": "023044",
