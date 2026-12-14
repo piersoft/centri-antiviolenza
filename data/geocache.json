@@ -215,6 +215,15 @@
   ],
   "riscontro": "VIALE ALDO MORO (civico più vicino: 17)"
  },
+ "Basilicata|Potenza|Palazzo San Gervasio|Via Calabria, 1": {
+  "istat": "076057",
+  "precisione": "civico",
+  "pt": [
+   40.932001,
+   15.975695
+  ],
+  "riscontro": "VIA CALABRIA 1"
+ },
  "Basilicata|Potenza|Potenza|Via Calabria, 1 (sito in Palazzo San Gervasio)": {
   "istat": "076063",
   "precisione": "civico",
@@ -701,6 +710,15 @@
   ],
   "riscontro": "VIA SANT'AGOSTINO DEGLI SCALZI"
  },
+ "Campania|Napoli|Napoli Municipalità III – Ambito N01|Viale Colli Aminei, 475b": {
+  "istat": "063049",
+  "precisione": "civico",
+  "pt": [
+   40.868307,
+   14.231076
+  ],
+  "riscontro": "VIALE COLLI AMINEI 475"
+ },
  "Campania|Napoli|Napoli Municipalità IV E VI - Ambito N01|Viale Hemingway, 102": {
   "istat": "063049",
   "precisione": "civico",
@@ -799,6 +817,15 @@
    14.3258243
   ],
   "riscontro": "OpenStreetMap: Via Francesco Cappiello 119, San Giorgio a Cremano"
+ },
+ "Campania|Napoli|San Giuseppe Vesuviano; Ottaviano; Poggiomarino; Terzigno; Palma Campania; San Gennaro Vesuviano; Striano|(Centro Antiviolenza - San Giuseppe Vesuviano) Piazza Elena d'Aosta, 1; (Sportello - San Giuseppe Vesuviano) Piazza Elena d'Aosta, 1; (Sportello - Ottaviano) Via Luigi Carbone, c/o Comune San Gennarello; (Sportello -Poggiomarino) Piazza Mazzini, 44; (Sportello - Terzigno) Via Gionti, 16; (Sportello - Palma Campania) Via Mauro; (Sportello - San Gennaro Vesuviano) Via B. Cozzolino c/o CAV \"Ginevra\"; (Sportello - Striano) Via Beniamino Marciano, 54": {
+  "istat": "063068",
+  "precisione": "comune",
+  "pt": [
+   40.82479,
+   14.48853
+  ],
+  "riscontro": null
  },
  "Campania|Napoli|Sant'Antonio Abate Ambito N32; Sportello: Pompei; Sportello: Gragnano|Via Roma 522; Indirizzo Pompei: Piazza Schettini; Indirizzo Gragnano: Via Sepolcri, 15": {
   "istat": "063074",
@@ -1565,6 +1592,15 @@
   ],
   "riscontro": "OpenStreetMap: Via Malpasso d'Acqua, Rocca Priora"
  },
+ "Lazio|Roma|Roma - Municipio III|Via Titano, 1": {
+  "istat": "058091",
+  "precisione": "via",
+  "pt": [
+   41.93631,
+   12.535438
+  ],
+  "riscontro": "VIA TITANO (civico più vicino: 2)"
+ },
  "Lazio|Roma|Roma - Municipio III|Via Titano, 3": {
   "istat": "058091",
   "precisione": "civico",
@@ -1619,6 +1655,15 @@
   ],
   "riscontro": null
  },
+ "Lazio|Roma|Roma - Municipio I|Circonvallazione Trionfale, 19": {
+  "istat": "058091",
+  "precisione": "civico",
+  "pt": [
+   41.910173,
+   12.449015
+  ],
+  "riscontro": "CIRCONVALLAZIONE TRIONFALE 19"
+ },
  "Lazio|Roma|Roma - Municipio I|Viale Mazzini, 73": {
   "istat": "058091",
   "precisione": "civico",
@@ -1629,6 +1674,15 @@
   "riscontro": "VIALE GIUSEPPE MAZZINI 73"
  },
  "Lazio|Roma|Roma - Municipio VIII|Via Ostiense, 147": {
+  "istat": "058091",
+  "precisione": "civico",
+  "pt": [
+   41.86312,
+   12.479112
+  ],
+  "riscontro": "VIA OSTIENSE 147"
+ },
+ "Lazio|Roma|Roma - Municipio VIII|Via Ostiense, 147 (ingresso cancello Via Libetta)": {
   "istat": "058091",
   "precisione": "civico",
   "pt": [
@@ -1798,6 +1852,15 @@
    12.110159
   ],
   "riscontro": "VIA SANTA MARIA IN GRADI 4"
+ },
+ "Lazio|Viterbo|Viterbo|Via della Pettinara, 4": {
+  "istat": "056059",
+  "precisione": "civico",
+  "pt": [
+   42.42096,
+   12.104524
+  ],
+  "riscontro": "VIA DELLA PETTINARA 4"
  },
  "Lazio|Viterbo|Viterbo|Via delle Mura, 17": {
   "istat": "056059",
@@ -4139,6 +4202,15 @@
   ],
   "riscontro": "OpenStreetMap: Via Verdi, 3, Castelfranco Veneto"
  },
+ "Veneto|Treviso|Castelfranco Veneto|Via Verdi, 3": {
+  "istat": "026012",
+  "precisione": "indirizzo_osm",
+  "pt": [
+   45.6707364,
+   11.9348514
+  ],
+  "riscontro": "OpenStreetMap: Via Verdi, 3, Castelfranco Veneto"
+ },
  "Veneto|Treviso|Montebelluna - Vedelago, Asolo, Valdobbiadene, Pieve di Soligo|(Montebelluna) Via Montegrappa; (Vedelago) Via Papa Sarto, 5; (Asolo) Via Forestuzzo, 5; (Valdobbiadene): Piazza Marconi, 1; (Pieve di Soligo) Via G. Battistella, 1": {
   "istat": "026046",
   "precisione": "via",
@@ -4256,6 +4328,15 @@
   ],
   "riscontro": "VIA SANDRO GALLO 32"
  },
+ "Veneto|Verona|Legnago; Sportello a Zevio|": {
+  "istat": "023044",
+  "precisione": "comune",
+  "pt": [
+   45.1548,
+   11.3054
+  ],
+  "riscontro": null
+ },
  "Veneto|Verona|Legnago|": {
   "istat": "023044",
   "precisione": "comune",
@@ -4309,6 +4390,15 @@
    11.35708
   ],
   "riscontro": "VIA FRATELLI PASINI 27"
+ },
+ "Veneto|Vicenza|Vicenza, Sportello dell'Università di Padova, Sportello di Arzignano, Sportello di Pojana Maggiore|(Vicenza) Via Vaccari, 113; (Arzignano) Corso G. Mazzini, 83; (Pojana Maggiore) Via Trieste, 5; (Università di Padova - sede Vicenza)": {
+  "istat": "024116",
+  "precisione": "civico",
+  "pt": [
+   45.537236,
+   11.524952
+  ],
+  "riscontro": "VIA GIUSEPPE VACCARI 113"
  },
  "Veneto|Vicenza|Vicenza, Sportello di Arzignano, Pojana Maggiore|(Vicenza) Via Vaccari, 113; (Arzignano) Corso G. Mazzini, 83; (Pojana Maggiore) Via Trieste, 5": {
   "istat": "024116",
