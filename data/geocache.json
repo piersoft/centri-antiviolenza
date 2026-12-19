@@ -1475,6 +1475,15 @@
   ],
   "riscontro": "VIA PONTINA"
  },
+ "Lazio|Latina|Aprilia, Cisterna di Latina, Cori|Centro antiviolenza di Aprilia: Via Pontina Km 46,600 Sportello di Cisterna di Latina: Via G. Zanella, 2 Sportello di Cori: presso ospedale di comunità di Cori": {
+  "istat": "059001",
+  "precisione": "comune",
+  "pt": [
+   41.58488,
+   12.65095
+  ],
+  "riscontro": null
+ },
  "Lazio|Latina|Latina|Viale dicembre, 43": {
   "istat": "059011",
   "precisione": "civico",
@@ -1555,6 +1564,15 @@
    12.2148206
   ],
   "riscontro": "OpenStreetMap: Via del Buttero, 3, Fiumicino"
+ },
+ "Lazio|Roma|Formello, Fiano Romano, Rignano Flaminio|Centro antiviolenza di Formello: Via XX Settembre, 2; Sportello di Fiano Romano: c/o Casa delle Associazioni - Castello Orsini - Piazza Matteotti, 21/A; Sportello di Rignano Flaminio: c/o il Comune - Piazza IV Novembre 1; Sportello di Castelnuovo di Porto: c/o il Comune - Piazza Vittorio Veneto, 16; Sportello di Riano: Via Cerchiara 1/B": {
+  "istat": "058038",
+  "precisione": "comune",
+  "pt": [
+   42.0678,
+   12.41289
+  ],
+  "riscontro": null
  },
  "Lazio|Roma|Formello, Fiano Romano, Rignano Flaminio|Via XX Settembre, 2": {
   "istat": "058038",
@@ -1863,6 +1881,15 @@
   "riscontro": "VIA DELLA PETTINARA 4"
  },
  "Lazio|Viterbo|Viterbo|Via delle Mura, 17": {
+  "istat": "056059",
+  "precisione": "civico",
+  "pt": [
+   42.420353,
+   12.102696
+  ],
+  "riscontro": "VIA DELLE MURA 17"
+ },
+ "Lazio|Viterbo|Viterbo|Via delle mura, 17": {
   "istat": "056059",
   "precisione": "civico",
   "pt": [
@@ -3472,6 +3499,15 @@
    15.434761
   ],
   "riscontro": "VIA SALVATORE QUASIMODO"
+ },
+ "Sicilia|Messina|Villa Franca Tirrena|Via Rovere, 3": {
+  "istat": "083105",
+  "precisione": "civico",
+  "pt": [
+   38.234785,
+   15.432028
+  ],
+  "riscontro": "VIA ROVERE 3"
  },
  "Sicilia|Palermo|Bagheria|Via Capitano Luigi Giorgi, 3": {
   "istat": "082006",
