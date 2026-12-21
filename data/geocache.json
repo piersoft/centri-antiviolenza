@@ -1466,6 +1466,15 @@
   ],
   "riscontro": null
  },
+ "Lazio|Frosinone|Sora|Via Vittorio Veneto snc": {
+  "istat": "060074",
+  "precisione": "via",
+  "pt": [
+   41.717528,
+   13.61424
+  ],
+  "riscontro": "VIA VITTORIO VENETO"
+ },
  "Lazio|Latina|Aprilia, Cisterna di Latina, Cori, Rocca Massima|Via Pontina Km 46,600": {
   "istat": "059001",
   "precisione": "via",
