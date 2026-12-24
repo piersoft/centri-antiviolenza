@@ -179,6 +179,15 @@
   ],
   "riscontro": null
  },
+ "Abruzzo|Teramo|Teramo|(Sportello di Teramo): Via Trento e Trieste, 8": {
+  "istat": "067041",
+  "precisione": "comune",
+  "pt": [
+   42.65625,
+   13.70425
+  ],
+  "riscontro": null
+ },
  "Abruzzo|Teramo|Teramo|Via Trento e Trieste, 8": {
   "istat": "067041",
   "precisione": "civico",

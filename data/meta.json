@@ -1,17 +1,17 @@
 {
   "fonte": "https://www.1522.eu/centri-antiviolenza/mappa.html",
   "pagina_modificata": "2026-11-18T16:47:38+01:00",
-  "aggiornamento_mappatura": "21/12/2026",
+  "aggiornamento_mappatura": "23/12/2026",
   "totale_centri": 441,
   "regioni": 20,
   "precisione": {
-    "civico": 272,
+    "civico": 271,
     "via": 67,
     "indirizzo_osm": 57,
-    "comune": 44,
+    "comune": 45,
     "provincia": 1,
     "non_trovato": 0
   },
-  "impronta": "adedb5fa9ae7f025f232f074258cece9217cbf9f",
-  "generato_il": "2026-12-21T11:49:47+00:00"
+  "impronta": "457890b4deddc7b56be59a14eeeaf2bc17812d5e",
+  "generato_il": "2026-12-24T11:28:50+00:00"
 }
